@@ -137,5 +137,5 @@ module 40_profile_no_hole_no_slit(tolerance,sections) {
     //translate ([44,45,0])t40plain_side_no_hole_no_slit();
     
     //"People always have been the foolish victims of deception and self-deception in politics, and they always will be until they have learnt to seek out the interests of some class or other behind all moral, religious, political and social phrases, declarations and promises."
-    //Written by Kifa Mar 2021 celestia@waifu.club
+    //Written by Kifa Mar 2021 
     //CC Public Domain 
